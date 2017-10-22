@@ -3,7 +3,7 @@ Intern 정리
 ----------------
 ##Study
 - [file Server](https://github.com/pizzazaza/InternOutstagram/blob/master/study/markdown/fileserver/FileServer.md)
-- [Recommend](https://github.com/pizzazaza/InternOutstagram/blob/master/study/markdown/recommand/Recommend.md)
+- [Recommend](https://github.com/pizzazaza/InternOutstagram/blob/master/study/markdown/recommend/Recommend.md)
 
 
 ----------------
